@@ -106,7 +106,29 @@ Open the local URL provided by Vite in your browser.
 - Explore practical applications of modern frontend technologies.
 
 ---
-
 ## 🔮 Future Enhancements
 
-- 📅 Exp
+- 📅 Expiry date tracking and alerts
+- 📈 Inventory analytics and reporting
+- 🛒 Automated shopping list generation
+- 🍳 Recipe suggestions based on available ingredients
+- 🔔 Low-stock notifications
+- 🤖 AI-powered inventory insights
+
+---
+
+## 🌐 Live Demo
+
+🚀 [Explore KitchenPulse](https://kitchen-pulse-t9d9.vercel.app/)
+
+---
+
+## 👩‍💻 Developer
+
+Developed as a frontend project using React, JavaScript, Vite and Tailwind CSS.
+
+---
+
+<p align="center">
+  🍽️ <b>KitchenPulse</b> — Smarter Inventory, Better Kitchen Operations.
+</p>
